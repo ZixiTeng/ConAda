@@ -1,0 +1,11 @@
+# Core
+torch>=1.10.0
+torch-geometric>=2.0.0
+
+# Torch-Geometric dependencies
+torch-scatter>=2.0.9
+
+# Data & Metrics
+numpy>=1.21.0
+scikit-learn>=1.0.0
+scipy>=1.7.0
